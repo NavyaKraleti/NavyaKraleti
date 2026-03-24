@@ -12,7 +12,7 @@
 - 🤖 Built **Playwright (JavaScript)** automation frameworks from scratch using Page Object Model and data-driven patterns
 - 📍 Based in **Dubai, UAE** — Immediate joiner — Sponsored visa
 - 🎓 MBA in Information Systems (GPA 9.6) | **ISTQB Foundation Level in progress**
-- 🌐 Portfolio: [navyakraleti.github.io/navya-portfolio](https://navyakraleti.github.io/navya-portfolio/)
+- 🌐 Portfolio: [navyakraleti.github.io](https://navyakraleti.github.io/)
 
 ---
 
@@ -95,7 +95,7 @@ QA for a healthcare data analytics platform processing ERP data through a multi-
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Navya%20Kraleti-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/navya-kraleti-a55a33253/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-navyakraleti.github.io-1B3A5C?style=flat&logo=github)](https://navyakraleti.github.io/navya-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-navyakraleti.github.io-1B3A5C?style=flat&logo=github)](https://navyakraleti.github.io/)
 [![Email](https://img.shields.io/badge/Email-navyakraleti346%40gmail.com-D14836?style=flat&logo=gmail)](mailto:navyakraleti346@gmail.com)
 
 ---
